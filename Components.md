@@ -7,3 +7,12 @@ This sensor was what controlled the addition of water to the plant via the pump.
 
 ### Arduino Uno
 The Arduino worked as it was supposed to for this project.
+### Other parts
+1 BJT Transistor
+Wires
+USB Cable
+1 6 volt battery pack (to power pump)
+4 AA Batteries
+1 Container of Water to water plants
+1 Diode (To protect the pump from power surges when transistor is shorted)
+
