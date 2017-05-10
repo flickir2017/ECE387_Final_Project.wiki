@@ -6,4 +6,6 @@ I went about trying to decipher the keywords by writing my own code using the gi
 While this chip was easy to interface with, the data it output was inconsistent. The chip works as follows, when there is no moisture in the soil, the resistance from the chip to the analog output pin is low, therefore the value on the analog pin reads at 5 volts analog or 1024 at 9600 baud. However, while the system was running, that is, the pump was adding water to the soil, the voltage readout actually increased, which makes the logic for watering the plant backwards.
 ### Arduino Uno
 In the second version of my code, there is logic that gets the last time that the Arduino was watered. This code did not work because the Arduino processor was not fast enough to perform these computations within one interrupt. This problem was alleviated through a second interrupt on the falling edge of the clock signal.
+### DS3231
+The clock chip had one issue and that was that it only kept the proper time at the beginning of my project. This was due to the battery in it was drained over the course of my project. I am able to set the time, but it is only accurate for an hour or so before it starts to lag behind. Over the first week of working on the project, the time was correct, but at the end of the two weeks working on the project, the time had to be reset fairly regularly.
 
