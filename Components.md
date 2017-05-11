@@ -12,7 +12,7 @@ The Arduino worked as it was supposed to for this project.
 1 Light Sensor
 Wires
 USB Cable
-1 6 volt battery pack (to power pump)
+1 6 volt battery pack (to power pump): Not pictured in the project schematic
 4 AA Batteries
 1 Container of Water to water plants
 1 Diode (To protect the pump from power surges when transistor is shorted)
