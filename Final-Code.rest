@@ -60,9 +60,9 @@ void pump(){
   int action = 0;
   if(pCounter == 10){ //This value is arbitrary and is for testing
   int pump = analogRead(analogPin);
-  if(pump < 300){ //Action required for the pump to water the plant
+  if(pump > 300){ //Action required for the pump to water the plant
     action = 1;
-  }else if(pump >= 300){ //Action for the pump not to water
+  }else if(pump <= 300){ //Action for the pump not to water
     action =2;
   }
   switch(action){
